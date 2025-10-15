@@ -1,0 +1,12 @@
+.env
+
+postgres_data/
+pgadmin_data/
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+
+*.log
